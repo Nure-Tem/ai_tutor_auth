@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "377101539656",
+    "project_id": "ai-tutor-outh",
+    "storage_bucket": "ai-tutor-outh.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:377101539656:android:c4047cea5eeb95bc583b7d",
+        "android_client_info": {
+          "package_name": "com.NT.ai_tutor_outh"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "377101539656-jpjq3b4i2kgcf4apemrppc5ihoh8h8af.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCP_J18v6w7lMG2AjSsSrZYw2YW5oNLVcI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "377101539656-jpjq3b4i2kgcf4apemrppc5ihoh8h8af.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
